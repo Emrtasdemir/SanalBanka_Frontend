@@ -1,0 +1,170 @@
+/*
+  Sanal Banka - JavaFX UI Theme
+  Amaç: modern, renkli, "internet bankacılığı" hissi.
+  Dış kütüphane yok (sadece JavaFX CSS).
+*/
+
+.app-root {
+    -fx-font-family: "Segoe UI", "Inter", "Arial";
+    -fx-background-color: #F5F7FB;
+}
+
+/* ===== Login ===== */
+
+.login-root {
+    -fx-background-color: linear-gradient(to bottom right, #0B1220, #1D4ED8, #0EA5E9);
+}
+
+.login-panel {
+    -fx-background-color: rgba(255,255,255,0.92);
+    -fx-background-radius: 18;
+    -fx-border-color: rgba(255,255,255,0.55);
+    -fx-border-radius: 18;
+    -fx-padding: 30;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.18), 22, 0.16, 0, 8);
+}
+
+/* Scroll: login form uzun olunca alt kısım görünmeyebiliyor */
+.login-scroll {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+    -fx-padding: 0;
+}
+
+.login-scroll > .viewport {
+    -fx-background-color: transparent;
+}
+
+.h1 {
+    -fx-font-size: 20px;
+    -fx-font-weight: 800;
+}
+
+.h2 {
+    -fx-font-size: 16px;
+    -fx-font-weight: 800;
+}
+
+.muted {
+    -fx-text-fill: #667085;
+}
+
+/* Inputs */
+.text-field, .password-field, .combo-box-base {
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+}
+
+/* Buttons */
+.button.primary {
+    -fx-background-color: linear-gradient(to right, #2563EB, #1D4ED8);
+    -fx-text-fill: white;
+    -fx-background-radius: 12;
+    -fx-padding: 10 14;
+    -fx-font-weight: 800;
+}
+
+.button.primary:hover {
+    -fx-background-color: linear-gradient(to right, #1D4ED8, #1E40AF);
+}
+
+.button.secondary {
+    -fx-background-color: #EEF2FF;
+    -fx-text-fill: #1D4ED8;
+    -fx-background-radius: 12;
+    -fx-padding: 10 14;
+    -fx-font-weight: 800;
+}
+
+.button.secondary:hover {
+    -fx-background-color: #E0E7FF;
+}
+
+.button.danger {
+    -fx-background-color: #FEE2E2;
+    -fx-text-fill: #B91C1C;
+    -fx-background-radius: 12;
+    -fx-padding: 10 14;
+    -fx-font-weight: 800;
+}
+
+/* ===== Main Layout ===== */
+
+.topbar {
+    -fx-background-color: white;
+    -fx-border-color: #E6E8F0;
+    -fx-border-width: 0 0 1 0;
+}
+
+.topbar-logo {
+    -fx-font-size: 18px;
+}
+
+.topbar-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: 800;
+}
+
+.topbar-user {
+    -fx-font-weight: 700;
+}
+
+.topbar-balance {
+    -fx-text-fill: #475467;
+}
+
+.sidebar {
+    -fx-background-color: #0B1220;
+}
+
+.sidebar-title {
+    -fx-text-fill: white;
+    -fx-font-weight: 800;
+    -fx-font-size: 14px;
+    -fx-padding: 0 0 6 0;
+}
+
+.nav-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: rgba(255,255,255,0.86);
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 10 12;
+    -fx-background-radius: 12;
+    -fx-font-weight: 700;
+}
+
+.nav-button:hover {
+    -fx-background-color: rgba(255,255,255,0.10);
+}
+
+.sidebar-info {
+    -fx-text-fill: rgba(255,255,255,0.70);
+    -fx-font-size: 12px;
+}
+
+.page {
+    -fx-background-color: transparent;
+}
+
+.stat-card {
+    -fx-background-color: white;
+    -fx-background-radius: 16;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 12, 0.14, 0, 4);
+}
+
+.stat-value {
+    -fx-font-size: 22px;
+    -fx-font-weight: 900;
+}
+
+.table-view {
+    -fx-background-color: white;
+    -fx-background-radius: 14;
+    -fx-padding: 8;
+    -fx-border-color: #E6E8F0;
+    -fx-border-radius: 14;
+}
+
+.separator:horizontal .line {
+    -fx-border-color: #E6E8F0;
+}
